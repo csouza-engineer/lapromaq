@@ -4,7 +4,9 @@
     <meta charset="UTF-8">
     <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48 64x64">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Linhas de Pesquisa - Lapromaq</title>
+    <title>Pesquisa e orientações - Lapromaq</title>
+    <link rel="stylesheet" href="assets/css/orientacoes.css">
+    <script src="assets/js/orientacoes.js" defer></script>
     <link rel="stylesheet" href="assets/css/style.css?v=20261212-1">
     <script src="assets/js/menu.js" defer></script>
 </head>
@@ -71,6 +73,137 @@
     </div>
 </section>
 
+
+<section id="orientacoes" aria-labelledby="titulo-orientacoes">
+    <h2 id="titulo-orientacoes">Pesquisas e orientações</h2>
+    <p>Conheça os trabalhos em andamento e as orientações concluídas em 2025 e 2026.</p>
+    <form hidden>
+        <label>Modalidade
+            <select name="modalidade">
+                <option value="">Todas</option>
+                <option>Iniciação científica</option>
+                <option>TCC</option>
+                <option>Mestrado</option>
+                <option>Doutorado</option>
+                <option>Pós-doutorado</option>
+            </select>
+        </label>
+        <label>Situação
+            <select name="situacao">
+                <option value="">Todas</option>
+                <option>Em andamento</option>
+                <option>Concluídas</option>
+            </select>
+        </label>
+        <label>Ano de início ou conclusão
+            <select name="ano">
+                <option value="">Todos</option>
+                <option>2026</option>
+                <option>2025</option>
+            </select>
+        </label>
+        <button type="reset">Limpar filtros</button>
+    </form>
+    <p role="status"></p>
+    <section>
+        <h3>Em andamento</h3>
+        <div class="orientacoes-grade">
+            <article data-modalidade="Iniciação científica" data-ano="2026">
+                <span>Iniciação científica · Início em 2026</span>
+                <h4>Desenvolvimento de programa computacional para simular a capacidade de tração otimizada de trator agrícola utilizando programação não-linear</h4>
+                <p>Maria Eduarda Aparecida Araujo Batista</p>
+                <small>Orientação de Cristiano Márcio Alves de Souza</small>
+            </article>
+            <article data-modalidade="Iniciação científica" data-ano="2026">
+                <span>Iniciação científica · Início em 2026</span>
+                <h4>Desenvolvimento de programa computacional para avaliar a retomada de operações agrícolas com base nas condições do solo limitantes à compactação</h4>
+                <p>Thiago Emanuel Carvalho</p>
+                <small>Orientação de Cristiano Márcio Alves de Souza</small>
+            </article>
+            <article data-modalidade="Mestrado" data-ano="2026">
+                <span>Mestrado · Início em 2026</span>
+                <h4>Influência de diferentes plantas de cobertura em rotação de culturas sobre a produtividade do milho e os atributos físicos de Latossolo Vermelho sob plantio direto</h4>
+                <p>Boneze Nhampoca Jaime Joaquim</p>
+                <small>Orientação de Cristiano Márcio Alves de Souza</small>
+            </article>
+
+
+            <article data-modalidade="Mestrado" data-ano="2025">
+                <span>Mestrado · Início em 2025</span>
+                <h4>Desenvolvimento e Implementação de um Sistema Automatizado para Controle Biológico em Lavouras Utilizando Drones para Soltura de Insetos Predadores</h4>
+                <p>Matheus Dias Belarmino</p>
+                <small>Orientação de Cristiano Márcio Alves de Souza</small>
+            </article>
+            <article data-modalidade="Mestrado" data-ano="2025">
+                <span>Mestrado · Início em 2025</span>
+                <h4>Avaliação de Fatores Ambientais e Ergonômicos de Atividades Realizadas em uma Unidade Armazenadora de Grãos</h4>
+                <p>Rayza Roxane de Oliveira Leite</p>
+                <small>Orientação de Cristiano Márcio Alves de Souza</small>
+            </article>
+            <article data-modalidade="Doutorado" data-ano="2025">
+                <span>Doutorado · Início em 2025</span>
+                <h4>Atributos físicos do solo sob diferentes rotações de culturas na produtividade do milho</h4>
+                <p>Dhiones Kenedys Ulisses Dias</p>
+                <small>Orientação de Cristiano Márcio Alves de Souza</small>
+            </article>
+        </div>
+    </section>
+    <section>
+        <h3>Concluídas</h3>
+        <div class="orientacoes-grade">
+            <article data-modalidade="Iniciação científica" data-ano="2026">
+                <span>Iniciação científica · 2026</span>
+                <h4>Programa computacional para dimensionar lastros de tratores agrícolas 4x4 em operações agrícolas</h4>
+                <p>João Victor Vilalba Rodrigues</p>
+                <small>Orientação de Cristiano Márcio Alves de Souza</small>
+            </article>
+            <article data-modalidade="Iniciação científica" data-ano="2026">
+                <span>Iniciação científica · 2026</span>
+                <h4>Programa computacional para determinação dos dias operacionais para trabalho com máquinas agrícolas</h4>
+                <p>Matheus Souza Cruz</p>
+                <small>Orientação de Cristiano Márcio Alves de Souza</small>
+            </article>
+            <article data-modalidade="TCC" data-ano="2026">
+                <span>TCC · 2026</span>
+                <h4>Projeto e avaliação computacional de uma máquina para quebra e separação de sementes de baru (<i>Dipteryx alata</i> Vog.)</h4>
+                <p>Eduardo Fukuda da Silva; Karla Dias da Silva</p>
+                <small>Orientação de Cristiano Márcio Alves de Souza</small>
+            </article>
+            <article data-modalidade="TCC" data-ano="2026">
+                <span>TCC · 2026</span>
+                <h4>Projeto e construção de um mecanismo para dispersão automatizada e georreferenciada de cápsulas para controle biológico</h4>
+                <p>Graciel Souza de Oliveira</p>
+                <small>Orientação de Cristiano Márcio Alves de Souza</small>
+            </article>
+            <article data-modalidade="TCC" data-ano="2026">
+                <span>TCC · 2026</span>
+                <h4>Desenvolvimento e aplicação do software LastroPRO para o dimensionamento e otimização da lastragem de tratores agrícolas</h4>
+                <p>João Victor Vilalba Rodrigues</p>
+                <small>Orientação de Cristiano Márcio Alves de Souza</small>
+            </article>
+            <article data-modalidade="Mestrado" data-ano="2026">
+                <span>Mestrado · 2026</span>
+                <h4>Avaliação do desempenho operacional de colhedoras de cana-de-açúcar de uma e duas linhas</h4>
+                <p>Marcelo Galiaso</p>
+                <small>Orientação de Roberto Carlos Orlando</small>
+                <small>Coorientação de Cristiano Márcio Alves de Souza</small>
+            </article>
+            <article data-modalidade="Doutorado" data-ano="2026">
+                <span>Doutorado · 2026</span>
+                <h4>Deposição e deriva da calda aplicada com o uso de aeronaves remotamente pilotadas na cultura da soja</h4>
+                <p>Fernando Mateus Paniagua Mendieta</p>
+                <small>Orientação de Cristiano Márcio Alves de Souza</small>
+            </article>
+            <article data-modalidade="Pós-doutorado" data-ano="2025 2026">
+                <span>Pós-doutorado · 2025–2026</span>
+                <h4>Supervisão de pós-doutorado na UFGD</h4>
+                <p>Leonardo França da Silva</p>
+                <small>Supervisão de Cristiano Márcio Alves de Souza</small>
+            </article>
+        </div>
+    </section>
+    <p>Fonte: <a href="https://busca-cv-lattes.cnpq.br/curriculo/4203780407747090">Currículo Lattes de Cristiano Márcio Alves de Souza</a>, atualizado em 02/12/2026.</p>
+</section>
 
 <footer>
     <p>© Lapromaq – Laboratório de Projeto de Máquinas – FCA – UFGD</p>
