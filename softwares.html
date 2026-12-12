@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Softwares - Lapromaq</title>
+    <link rel="stylesheet" href="assets/css/style.css?v=20261212-1">
+    <script src="assets/js/menu.js" defer></script>
+    <style>
+        main { width: min(1080px, 92%); margin: 38px auto 48px; color: #0a2a43; }
+        h1 { text-align: center; margin: 0 0 28px; }
+        h2 { margin: 8px 0 12px; font-size: 1.45rem; }
+        p { margin: 0; color: #354853; line-height: 1.6; }
+        .catalogo { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 390px), 1fr)); gap: 20px; }
+        .card { padding: 24px; }
+        .card small { color: #076b74; font-weight: bold; font-size: .9rem; }
+        details { margin-top: 18px; border-top: 1px solid #dce5eb; padding-top: 14px; }
+        summary { font-weight: bold; cursor: pointer; }
+        details p { margin-top: 10px; }
+        aside { margin-top: 26px; background: #e4eef3; padding: 24px; border-radius: 8px; }
+        aside h2 { margin-top: 0; font-size: 1.2rem; }
+        aside a { display: inline-block; margin-top: 16px; padding: 12px 18px; border-radius: 6px; color: white; background: #0a2a43; font-weight: bold; text-decoration: none; }
+        aside a:hover { background: #075d70; }
+    </style>
+</head>
+<body>
+<header>
+    <img src="images/lapromaq-logo.png" alt="Logo LAPROMAQ">
+    <nav id="menu">
+        <a href="index.html">Início</a>
+        <a href="equipe.html">Equipe</a>
+        <a href="pesquisa.html">Pesquisa</a>
+        <a href="infraestrutura.html">Infraestrutura</a>
+        <a href="publicacoes.html">Publicações</a>
+        <a href="softwares.html" aria-current="page">Softwares</a>
+        <a href="painel.html">Projetos</a>
+        <a href="contato.html">Contato</a>
+    </nav>
+    <button class="menu-btn" onclick="toggleMenu()" aria-label="Abrir ou fechar menu" aria-controls="menu">☰</button>
+</header>
+<main>
+    <h1>Softwares</h1>
+    <div class="catalogo">
+        <article class="card">
+            <small>Tratores agrícolas</small>
+            <h2>LastroPRO</h2>
+            <p>Dimensiona a lastragem de tratores agrícolas e analisa como a distribuição de peso entre os eixos influencia a capacidade de tração.</p>
+            <details>
+                <summary>Como aplicar</summary>
+                <p>Compare combinações de lastros dianteiros e traseiros para diferentes condições de solo, tipos de pneu e níveis de patinagem. Observe o efeito sobre a força na barra de tração e a eficiência tratória.</p>
+            </details>
+        </article>
+        <article class="card">
+            <small>Tecnologia de aplicação</small>
+            <h2>SpyDy – SprayDynamics</h2>
+            <p>Simula o desempenho operacional, o consumo de energia e os efeitos das condições meteorológicas na pulverização agrícola.</p>
+            <details>
+                <summary>Como aplicar</summary>
+                <p>Compare a área pulverizada por hora e a energia consumida por hectare em diferentes cenários. Avalie como temperatura, umidade relativa e vento influenciam a evaporação e a deriva das gotas.</p>
+            </details>
+        </article>
+        <article class="card">
+            <small>Pós-colheita</small>
+            <h2>Entalytics</h2>
+            <p>Estima a energia necessária para retirar água de produtos agrícolas durante a secagem.</p>
+            <details>
+                <summary>Como aplicar</summary>
+                <p>Compare modelos de umidade de equilíbrio, examine os erros de ajuste aos dados experimentais e analise como a entalpia de vaporização varia com o teor de água do produto.</p>
+            </details>
+        </article>
+        <article class="card">
+            <small>Colheita e automação</small>
+            <h2>AgriHeaderSim</h2>
+            <p>Simula a resposta do sistema de controle da plataforma de uma colhedora às irregularidades do terreno.</p>
+            <details>
+                <summary>Como aplicar</summary>
+                <p>Varie a velocidade de deslocamento, a pressão hidráulica e a força de referência para comparar como diferentes estratégias de controle mantêm o contato da plataforma com o solo.</p>
+            </details>
+        </article>
+    </div>
+    <aside>
+        <h2>Acervo de programas e aplicações</h2>
+        <p>O catálogo pessoal do Prof. Cristiano Márcio Alves de Souza reúne programas anteriores, como SimTractor, SimTrilha Feijão, SimSec e EtaGRÃO, com descrições e referências de trabalhos relacionados.</p>
+        <a href="https://csouza-engineer.github.io/softw.html">Consultar o acervo</a>
+    </aside>
+</main>
+<footer>
+    <p>© Lapromaq – Laboratório de Projeto de Máquinas – FCA – UFGD</p>
+</footer>
+</body>
+</html>
