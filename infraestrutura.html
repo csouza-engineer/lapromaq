@@ -2,8 +2,40 @@
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Infraestrutura - Lapromaq</title>
     <link rel="stylesheet" href="assets/css/style.css">
+    <style>
+        .infra { width: min(1080px, 92%); margin: 38px auto 48px; color: #0a2a43; }
+        .infra h1, .infra-intro { text-align: center; }
+        .infra h1 { margin: 0 0 12px; }
+        .infra p { color: #354853; line-height: 1.6; margin: 0; }
+        .infra .infra-intro { max-width: 760px; margin: 0 auto 30px; }
+        .infra-grade { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 390px), 1fr)); gap: 20px; }
+        .infra h2 { font-size: 1.25rem; margin: 0 0 10px; }
+        .infra .card { padding: 24px; }
+        .infra-recursos { margin: 36px 0 28px; }
+        .infra-recursos h2 { font-size: 1.5rem; }
+        .infra-recursos details { margin-top: 12px; background: white; border-radius: 8px; border: 1px solid #d7e1e7; }
+        .infra-recursos summary { cursor: pointer; padding: 18px 20px; font-size: 1.08rem; font-weight: bold; }
+        .infra-recursos summary::marker { color: #076b74; }
+        .infra-recursos summary:hover, .infra-recursos details[open] summary { color: #076b74; }
+        .infra-recursos details p, .infra-recursos dl { margin: 0; padding: 0 20px 20px; }
+        .infra-recursos dl { display: grid; grid-template-columns: minmax(155px, 28%) 1fr; row-gap: 12px; line-height: 1.5; }
+        .infra-recursos dd { margin: 0; color: #354853; }
+        .infra-recursos dt { font-weight: bold; padding-right: 14px; }
+        .infra-recursos ul { margin: 0; padding: 0 24px 20px 40px; columns: 2 320px; color: #354853; line-height: 1.5; }
+        .infra-recursos li { break-inside: avoid; padding-bottom: 6px; }
+        .infra-recursos a { color: #075d70; }
+        @media (max-width: 600px) {
+            .infra-recursos dl { display: block; }
+            .infra-recursos dt:not(:first-child) { margin-top: 12px; }
+        }
+        .infra svg { width: 36px; height: 36px; stroke: #076b74; stroke-width: 1.5; fill: none; stroke-linejoin: round; stroke-linecap: round; margin-bottom: 12px; }
+        .infra-local { margin-top: 24px; padding: 22px; background: #e4eef3; border-radius: 8px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }
+        .infra-local a { background: #0a2a43; color: white; padding: 12px 18px; border-radius: 6px; font-weight: bold; text-decoration: none; }
+        .infra-local a:hover { background: #075d70; }
+    </style>
     <script src="assets/js/menu.js" defer></script>
 </head>
 <body>
@@ -14,7 +46,7 @@
         <a href="index.html">Início</a>
         <a href="equipe.html">Equipe</a>
         <a href="pesquisa.html">Linhas de Pesquisa</a>
-        <a href="infraestrutura.html">Infraestrutura</a>
+        <a href="infraestrutura.html" aria-current="page">Infraestrutura</a>
         <a href="publicacoes.html">Publicações</a>
         <a href="painel.html">Painel de Projetos</a>
         <a href="contato.html">Contato</a>
@@ -22,10 +54,95 @@
     <button class="menu-btn" onclick="toggleMenu()">☰</button>
 </header>
 
-<section class="sobre">
-    <h2>Infraestrutura</h2>
-    <p>Máquinas, equipamentos, softwares e espaço físico do laboratório serão apresentados aqui.</p>
-</section>
+<main class="infra">
+    <h1>Infraestrutura</h1>
+    <p class="infra-intro">O Laboratório de Projeto de Máquinas (Lapromaq) da FCA/UFGD reúne estudantes e pesquisadores para desenvolver máquinas e implementos agrícolas. As atividades vão da concepção e da análise de viabilidade técnica e econômica à construção e aos ensaios de protótipos.</p>
+    <div class="infra-grade">
+        <section class="card">
+            <svg viewBox="0 0 32 32" aria-hidden="true">
+                <rect x="2" y="3" width="28" height="20" rx="2"/>
+                <path d="M13 23v5m6-5v5M9 28h14M10 10l6-3 6 3v6l-6 3-6-3zM10 10l6 3 6-3m-6 3v6"/>
+            </svg>
+            <h2>Projeto e simulação</h2>
+            <p>Antes de construir um protótipo, a equipe modela peças e conjuntos em computador. As simulações ajudam a comparar alternativas de projeto e a prever o movimento e os esforços nos mecanismos.</p>
+        </section>
+        <section class="card">
+            <svg viewBox="0 0 32 32" aria-hidden="true">
+                <path d="M2 20h28v3H2zM5 23v6m22-6v6M5 20V5h22v15M9 10h10v5H9zM19 12.5h5M12 15v5m5-5v5"/>
+            </svg>
+            <h2>Bancadas didáticas</h2>
+            <p>A bancada de elementos de máquinas permite observar como os componentes transmitem movimento. Na bancada eletro-hidráulica, os estudantes investigam como comandos elétricos controlam o acionamento de sistemas hidráulicos.</p>
+        </section>
+        <section class="card">
+            <svg viewBox="0 0 32 32" aria-hidden="true">
+                <path d="M3 4v23h26M6 18h5l4-10 5 15 4-10h5"/>
+                <circle cx="15" cy="8" r="1.5"/>
+            </svg>
+            <h2>Instrumentação e aquisição de dados</h2>
+            <p>Durante os ensaios, a equipe mede força, torque e rotação. O registro dessas grandezas ao longo do tempo permite comparar o desempenho dos mecanismos em diferentes condições de operação.</p>
+        </section>
+        <section class="card">
+            <svg viewBox="0 0 32 32" aria-hidden="true">
+                <circle cx="8" cy="22" r="5"/><circle cx="24" cy="10" r="5"/>
+                <path d="M5 18L21 6M11 26l16-12M6 22h4m-2-2v4M22 10h4m-2-2v4"/>
+            </svg>
+            <h2>Construção e ensaio de protótipos</h2>
+            <p>A equipe monta e testa mecanismos para avaliar se executam a tarefa prevista. Um exemplo é o dispersor de cápsulas para controle biológico, cujo ensaio verificou a resposta do motor elétrico aos comandos de liberação das cápsulas.</p>
+        </section>
+    </div>
+    <section class="infra-recursos">
+        <h2>Recursos e atividades de ensino</h2>
+        <p>As quantidades, capacidades e disciplinas abaixo constam do
+            <a href="https://files.ufgd.edu.br/arquivos/arquivos/78/COGRAD/PPC_Engenharia_Agricola_UFGD_2020.pdf#page=76">Projeto Pedagógico do Curso de Engenharia Agrícola da UFGD (2020)</a>.</p>
+        <details open>
+            <summary>Espaço físico e bancadas</summary>
+            <p>A sala do laboratório reúne estações de trabalho, um projetor multimídia e duas bancadas didáticas, uma de eletro-hidráulica e outra de elementos de máquinas. O espaço atende a aulas teóricas e práticas, treinamentos e apresentações de projetos.</p>
+        </details>
+        <details>
+            <summary>Equipamentos e instrumentação</summary>
+            <dl>
+                <dt>Células de carga</dt>
+                <dd>Capacidades nominais de 250, 500 e 5.000 kg para ensaios de força.</dd>
+                <dt>Transdutor de torque</dt>
+                <dd>Capacidade de 1.200 N·m para medir o torque transmitido por eixos.</dd>
+                <dt>Tacômetro digital</dt>
+                <dd>Medição da velocidade de rotação de componentes.</dd>
+                <dt>Sistema de aquisição de dados</dt>
+                <dd>Registro automático dos sinais dos sensores durante os ensaios.</dd>
+            </dl>
+        </details>
+        <details>
+            <summary>Recursos computacionais</summary>
+            <p>O projeto pedagógico registra quatro computadores com ferramentas para as etapas de projeto, análise e fabricação.</p>
+            <dl>
+                <dt>CAD</dt><dd>Desenho técnico e modelagem de peças e conjuntos mecânicos.</dd>
+                <dt>CAE</dt><dd>Análise de esforços e simulação do comportamento dos mecanismos.</dd>
+                <dt>CAPP</dt><dd>Planejamento da sequência de operações de fabricação.</dd>
+                <dt>CAM</dt><dd>Programação das operações de fabricação com auxílio do computador.</dd>
+            </dl>
+        </details>
+        <details>
+            <summary>Disciplinas atendidas</summary>
+            <ul>
+                <li>Projeto de Máquinas Agrícolas</li>
+                <li>Elementos de Máquinas Agrícolas</li>
+                <li>Representação de Elementos Mecânicos</li>
+                <li>Otimização</li>
+                <li>Engenharia de Sistemas Agrícolas</li>
+                <li>Métodos Numéricos para Engenharia</li>
+                <li>Ergonomia em Máquinas Agrícolas</li>
+                <li>Avaliação do Desempenho de Máquinas Agrícolas</li>
+            </ul>
+        </details>
+    </section>
+    <section class="infra-local">
+        <div>
+            <h2>Onde fica o laboratório</h2>
+            <p>Prédio da Engenharia Agrícola · FCA/UFGD · Dourados, MS</p>
+        </div>
+        <a href="contato.html">Ver mapa e contato</a>
+    </section>
+</main>
 
 <footer>
     <p>© Lapromaq – Laboratório de Projeto de Máquinas – FCA – UFGD</p>
