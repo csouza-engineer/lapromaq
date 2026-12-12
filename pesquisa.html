@@ -5,8 +5,8 @@
     <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48 64x64">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Pesquisa e orientações - Lapromaq</title>
-    <link rel="stylesheet" href="assets/css/orientacoes.css">
-    <script src="assets/js/orientacoes.js" defer></script>
+    <link rel="stylesheet" href="assets/css/orientacoes.css?v=20261212-2">
+    <script src="assets/js/orientacoes.js?v=20261212-2" defer></script>
     <link rel="stylesheet" href="assets/css/style.css?v=20261212-1">
     <script src="assets/js/menu.js" defer></script>
 </head>
@@ -76,8 +76,11 @@
 
 <section id="orientacoes" aria-labelledby="titulo-orientacoes">
     <h2 id="titulo-orientacoes">Pesquisas e orientações</h2>
-    <p>Conheça os trabalhos em andamento e as orientações concluídas em 2025 e 2026.</p>
+    <p>Conheça os trabalhos em andamento e as orientações concluídas desde 2015.</p>
     <form hidden>
+        <label class="busca-orientacao">Buscar por nome ou tema
+            <input type="search" name="busca" placeholder="Ex. colhedora ou Rayza">
+        </label>
         <label>Modalidade
             <select name="modalidade">
                 <option value="">Todas</option>
@@ -95,11 +98,21 @@
                 <option>Concluídas</option>
             </select>
         </label>
-        <label>Ano de início ou conclusão
+        <label>Ano ou período
             <select name="ano">
                 <option value="">Todos</option>
                 <option>2026</option>
                 <option>2025</option>
+                <option>2024</option>
+                <option>2023</option>
+                <option>2022</option>
+                <option>2021</option>
+                <option>2020</option>
+                <option>2019</option>
+                <option>2018</option>
+                <option>2017</option>
+                <option>2016</option>
+                <option>2015</option>
             </select>
         </label>
         <button type="reset">Limpar filtros</button>
@@ -120,14 +133,6 @@
                 <p>Thiago Emanuel Carvalho</p>
                 <small>Orientação de Cristiano Márcio Alves de Souza</small>
             </article>
-            <article data-modalidade="Mestrado" data-ano="2026">
-                <span>Mestrado · Início em 2026</span>
-                <h4>Influência de diferentes plantas de cobertura em rotação de culturas sobre a produtividade do milho e os atributos físicos de Latossolo Vermelho sob plantio direto</h4>
-                <p>Boneze Nhampoca Jaime Joaquim</p>
-                <small>Orientação de Cristiano Márcio Alves de Souza</small>
-            </article>
-
-
             <article data-modalidade="Mestrado" data-ano="2025">
                 <span>Mestrado · Início em 2025</span>
                 <h4>Desenvolvimento e Implementação de um Sistema Automatizado para Controle Biológico em Lavouras Utilizando Drones para Soltura de Insetos Predadores</h4>
@@ -138,12 +143,6 @@
                 <span>Mestrado · Início em 2025</span>
                 <h4>Avaliação de Fatores Ambientais e Ergonômicos de Atividades Realizadas em uma Unidade Armazenadora de Grãos</h4>
                 <p>Rayza Roxane de Oliveira Leite</p>
-                <small>Orientação de Cristiano Márcio Alves de Souza</small>
-            </article>
-            <article data-modalidade="Doutorado" data-ano="2025">
-                <span>Doutorado · Início em 2025</span>
-                <h4>Atributos físicos do solo sob diferentes rotações de culturas na produtividade do milho</h4>
-                <p>Dhiones Kenedys Ulisses Dias</p>
                 <small>Orientação de Cristiano Márcio Alves de Souza</small>
             </article>
         </div>
@@ -194,15 +193,351 @@
                 <p>Fernando Mateus Paniagua Mendieta</p>
                 <small>Orientação de Cristiano Márcio Alves de Souza</small>
             </article>
-            <article data-modalidade="Pós-doutorado" data-ano="2025 2026">
-                <span>Pós-doutorado · 2025–2026</span>
-                <h4>Supervisão de pós-doutorado na UFGD</h4>
+            <article data-modalidade="Pós-doutorado" data-ano="2024 2025 2026">
+                <span>Pós-doutorado · 2024–2026</span>
+                <h4>Área de pesquisa — Modelagem, otimização e análise de dados aplicadas à engenharia agrícola</h4>
                 <p>Leonardo França da Silva</p>
                 <small>Supervisão de Cristiano Márcio Alves de Souza</small>
             </article>
+            <article data-modalidade="Mestrado" data-ano="2024">
+                <span>Mestrado · 2024</span>
+                <h4>Simulação do controle da altura de corte de colhedora em solo submetido a diferentes sulcadores e velocidades no plantio</h4>
+                <p>Larissa Porto Ale</p>
+                <small>Orientação de Cristiano Márcio Alves de Souza</small>
+            </article>
+            <article data-modalidade="Mestrado" data-ano="2024">
+                <span>Mestrado · 2024</span>
+                <h4>Distribuição e deposição de fertilizante potássico sólido em aplicação aérea com variação de altura e tamanho de faixa</h4>
+                <p>Agadir Jhonatan Mossmann</p>
+                <small>Coorientação de Cristiano Márcio Alves de Souza</small>
+            </article>
+            <article data-modalidade="TCC" data-ano="2024">
+                <span>TCC · 2024</span>
+                <h4>Avaliação da qualidade da semeadura da soja</h4>
+                <p>Geovana Hevelyn O. Rodrigues; Jordana Santos C. de Souza</p>
+                <small>Orientação de Cristiano Márcio Alves de Souza</small>
+            </article>
+            <article data-modalidade="TCC" data-ano="2024">
+                <span>TCC · 2024</span>
+                <h4>Desenvolvimento de um mecanismo de dispersão de cápsulas para o controle biológico usando aeronave pilotada remotamente</h4>
+                <p>Fabio da Silva Ferreira</p>
+                <small>Orientação de Cristiano Márcio Alves de Souza</small>
+            </article>
+            <article data-modalidade="Iniciação científica" data-ano="2024">
+                <span>Iniciação científica · 2024</span>
+                <h4>Otimização da capacidade de tração de trator agrícola utilizando programação em Python</h4>
+                <p>Álvaro Bertucchi Saccomani</p>
+                <small>Orientação de Cristiano Márcio Alves de Souza</small>
+            </article>
+            <article data-modalidade="Iniciação científica" data-ano="2024">
+                <span>Iniciação científica · 2024</span>
+                <h4>Modelagem para lastrar trator agrícola 4x4 em operações agrícolas mecanizadas</h4>
+                <p>Gabriela Moraes Fortes</p>
+                <small>Orientação de Cristiano Márcio Alves de Souza</small>
+            </article>
+            <article data-modalidade="Iniciação científica" data-ano="2024">
+                <span>Iniciação científica · 2024</span>
+                <h4>Modelagem usando inteligência artificial para análise e classificação da qualidade de grãos de feijão colhidos por colhedora</h4>
+                <p>Alison Nogueira Strada</p>
+                <small>Orientação de Cristiano Márcio Alves de Souza</small>
+            </article>
+            <article data-modalidade="Iniciação científica" data-ano="2024">
+                <span>Iniciação científica · 2024</span>
+                <h4>Determinação de propriedades físico-mecânicas de frutos e sementes do baruzeiro (<i>Dipteryx alata</i> Vog.)</h4>
+                <p>Eduardo Fukuda da Silva</p>
+                <small>Orientação de Cristiano Márcio Alves de Souza</small>
+            </article>
+            <article data-modalidade="TCC" data-ano="2023">
+                <span>TCC · 2023</span>
+                <h4>Análise multivariada da resistência à penetração em solo de plantio direto da soja submetido a diferentes níveis de compactação</h4>
+                <p>Macister Guaresi de Oliveira; Mateus Aguiar</p>
+                <small>Orientação de Cristiano Márcio Alves de Souza</small>
+            </article>
+            <article data-modalidade="Mestrado" data-ano="2022">
+                <span>Mestrado · 2022</span>
+                <h4>Variabilidade espacial dos componentes de produção do milho e a correlação com a produtividade</h4>
+                <p>Fernando Mateus Paniagua Mendieta</p>
+                <small>Orientação de Cristiano Márcio Alves de Souza</small>
+            </article>
+            <article data-modalidade="Mestrado" data-ano="2022">
+                <span>Mestrado · 2022</span>
+                <h4>Avaliação do desempenho operacional e energético de trator equipado com dois tipos de pneus agrícolas</h4>
+                <p>Tainara Regina Cerutti Torres Bahia</p>
+                <small>Orientação de Cristiano Márcio Alves de Souza</small>
+            </article>
+            <article data-modalidade="Mestrado" data-ano="2022">
+                <span>Mestrado · 2022</span>
+                <h4>Simulação do desempenho tratório de trator agrícola com pneus radial e diagonal</h4>
+                <p>João Pedro Rodrigues da Silva</p>
+                <small>Orientação de Cristiano Márcio Alves de Souza</small>
+            </article>
+            <article data-modalidade="Doutorado" data-ano="2022">
+                <span>Doutorado · 2022</span>
+                <h4>Espacialização e variabilidade temporal da produtividade da soja e do milho</h4>
+                <p>Evelize Nayara Santana da Silva</p>
+                <small>Orientação de Cristiano Márcio Alves de Souza</small>
+            </article>
+            <article data-modalidade="TCC" data-ano="2022">
+                <span>TCC · 2022</span>
+                <h4>Desenvolvimento de um programa computacional online para lastragem de tratores agrícolas de rodas</h4>
+                <p>Alanda Ferreira Crestani</p>
+                <small>Orientação de Cristiano Márcio Alves de Souza</small>
+            </article>
+            <article data-modalidade="TCC" data-ano="2022">
+                <span>TCC · 2022</span>
+                <h4>Variabilidade espacial da condutividade elétrica do solo e da produtividade do milho safrinha</h4>
+                <p>Guilherme Primo Vieira; Wilian Ramos Dos Santos</p>
+                <small>Orientação de Cristiano Márcio Alves de Souza</small>
+            </article>
+            <article data-modalidade="Pós-doutorado" data-ano="2019 2020 2021">
+                <span>Pós-doutorado · 2019–2021</span>
+                <h4>Modelagem matemática do desempenho operacional e relações máquina-solo-planta em sistema de semeadura direta sob diferentes teores de água e profundidades do mecanismo sulcador</h4>
+                <p>Sálvio Napoleão Soares Arcoverde</p>
+                <small>Supervisão de Cristiano Márcio Alves de Souza</small>
+            </article>
+            <article data-modalidade="Mestrado" data-ano="2021">
+                <span>Mestrado · 2021</span>
+                <h4>Níveis de compactação e sistemas de preparo sobre atributos físicos do solo e produtividade da soja</h4>
+                <p>Thayná Mendes Machado</p>
+                <small>Orientação de Cristiano Márcio Alves de Souza</small>
+            </article>
+            <article data-modalidade="Mestrado" data-ano="2021">
+                <span>Mestrado · 2021</span>
+                <h4>Efeito dos níveis de compactação e sistemas de cultivo nos atributos químicos do solo e na exportação de nutrientes pela soja</h4>
+                <p>Andressa Chagas</p>
+                <small>Orientação de Cristiano Márcio Alves de Souza</small>
+            </article>
+            <article data-modalidade="Mestrado" data-ano="2021">
+                <span>Mestrado · 2021</span>
+                <h4>Modelagem da capacidade de suporte de carga e da tensão no solo cultivado com cana-de-açúcar</h4>
+                <p>Ana Laura Fialho de Araújo</p>
+                <small>Orientação de Cristiano Márcio Alves de Souza</small>
+            </article>
+            <article data-modalidade="Mestrado" data-ano="2021">
+                <span>Mestrado · 2021</span>
+                <h4>Predição de série temporal de precipitação utilizando modelo auto-regressivo não-linear com entradas exógenas - NARX</h4>
+                <p>Rodolfo Timoteo da Silva</p>
+                <small>Orientação de Cristiano Márcio Alves de Souza</small>
+            </article>
+            <article data-modalidade="TCC" data-ano="2021">
+                <span>TCC · 2021</span>
+                <h4>Atributos físicos do solo e produção de aveia branca em plantio direto sob intensidades de tráfego de trator</h4>
+                <p>Larissa Porto Ale</p>
+                <small>Orientação de Cristiano Márcio Alves de Souza</small>
+            </article>
+            <article data-modalidade="TCC" data-ano="2021">
+                <span>TCC · 2021</span>
+                <h4>Compactação do solo e fatores operacionais da semeadora-adubadora na distribuição longitudinal da soja</h4>
+                <p>Ítalo Carvalho Ferreira Lopes</p>
+                <small>Orientação de Cristiano Márcio Alves de Souza</small>
+            </article>
+            <article data-modalidade="TCC" data-ano="2021">
+                <span>TCC · 2021</span>
+                <h4>Projeto adaptativo e teste de um cultivador-adubador para controle de plantas daninhas na cultura da mandioca</h4>
+                <p>Leonardo Estevão da Silva; Otávio Estevão da Silva</p>
+                <small>Orientação de Cristiano Márcio Alves de Souza</small>
+            </article>
+            <article data-modalidade="TCC" data-ano="2021">
+                <span>TCC · 2021</span>
+                <h4>Variabilidade espacial da produtividade da soja e sua correlação com a qualidade da semeadura</h4>
+                <p>Waniele Marley Rodrigues Ribeiro</p>
+                <small>Orientação de Cristiano Márcio Alves de Souza</small>
+            </article>
+            <article data-modalidade="Iniciação científica" data-ano="2021">
+                <span>Iniciação científica · 2021</span>
+                <h4>Modelagem matemática do comportamento dinâmico de trator-semeadora em função da profundidade do mecanismo sulcador em sistema de semeadura direta</h4>
+                <p>Fabio da Silva Ferreira</p>
+                <small>Orientação de Cristiano Márcio Alves de Souza</small>
+            </article>
+            <article data-modalidade="Iniciação científica" data-ano="2021">
+                <span>Iniciação científica · 2021</span>
+                <h4>Desenvolvimento de um programa computacional para estimar a entalpia de vaporização d'água em produtos agrícolas</h4>
+                <p>Ricardo Bassani</p>
+                <small>Orientação de Cristiano Márcio Alves de Souza</small>
+            </article>
+            <article data-modalidade="Iniciação científica" data-ano="2021">
+                <span>Iniciação científica · 2021</span>
+                <h4>Desempenho energético de um trator-semeadora em função da profundidade do mecanismo sulcador em sistema de semeadura direta</h4>
+                <p>Larissa Porto Ale</p>
+                <small>Orientação de Cristiano Márcio Alves de Souza</small>
+            </article>
+            <article data-modalidade="TCC" data-ano="2021">
+                <span>TCC · 2021</span>
+                <h4>Análise econômica da operação de preparo de solo para a cultura do arroz usando dois conjuntos trator-grade</h4>
+                <p>Ricardo Bassani</p>
+                <small>Orientação de Cristiano Márcio Alves de Souza</small>
+            </article>
+            <article data-modalidade="Mestrado" data-ano="2020">
+                <span>Mestrado · 2020</span>
+                <h4>Desenvolvimento de um medidor de condutividade elétrica do solo como ferramenta para agricultura de precisão</h4>
+                <p>José Carlos Venturin</p>
+                <small>Orientação de Cristiano Márcio Alves de Souza</small>
+            </article>
+            <article data-modalidade="Iniciação científica" data-ano="2020">
+                <span>Iniciação científica · 2020</span>
+                <h4>Desenvolvimento de um programa de computador para predizer o desempenho de tratores agrícolas em diferentes terrenos com cana-de-açúcar</h4>
+                <p>Daniel Gustavo de Souza Medeiros</p>
+                <small>Orientação de Cristiano Márcio Alves de Souza</small>
+            </article>
+            <article data-modalidade="Iniciação científica" data-ano="2020">
+                <span>Iniciação científica · 2020</span>
+                <h4>Análise técnica e econômica da colheita semimecanizada de feijão usando simulação dinâmica</h4>
+                <p>Erich Liborio de Paiva</p>
+                <small>Orientação de Cristiano Márcio Alves de Souza</small>
+            </article>
+            <article data-modalidade="Iniciação científica" data-ano="2020">
+                <span>Iniciação científica · 2020</span>
+                <h4>Atributos físicos do solo em sistema de plantio direto da soja submetido a diferentes níveis de compactação e velocidades de semeadura em área de renovação de canavial</h4>
+                <p>Fabio da Silva Ferreira</p>
+                <small>Orientação de Cristiano Márcio Alves de Souza</small>
+            </article>
+            <article data-modalidade="Mestrado" data-ano="2019">
+                <span>Mestrado · 2019</span>
+                <h4>Construção de bancadas para auxiliar no ensino de elementos de máquinas e de testes de motores de pequeno porte</h4>
+                <p>Gilberto da Luz Oliveira</p>
+                <small>Orientação de Cristiano Márcio Alves de Souza</small>
+            </article>
+            <article data-modalidade="Mestrado" data-ano="2019">
+                <span>Mestrado · 2019</span>
+                <h4>Qualidade físico-química da calda de pulverização com associação de produtos fitossanitários</h4>
+                <p>Fernando Burin</p>
+                <small>Orientação de Cristiano Márcio Alves de Souza</small>
+            </article>
+            <article data-modalidade="Doutorado" data-ano="2019">
+                <span>Doutorado · 2019</span>
+                <h4>Deposição de calda e manejo de fungicidas para o controle de ferrugem asiática na soja</h4>
+                <p>Antonio Luiz Viegas Neto</p>
+                <small>Orientação de Cristiano Márcio Alves de Souza</small>
+            </article>
+            <article data-modalidade="TCC" data-ano="2019">
+                <span>TCC · 2019</span>
+                <h4>Desempenho de cultivares de cana-de-açúcar em dois preparos do solo avaliado na primeira soca</h4>
+                <p>Lucas Teixeira da Silva; Weslley Rodrigues Santos</p>
+                <small>Orientação de Cristiano Márcio Alves de Souza</small>
+            </article>
+            <article data-modalidade="TCC" data-ano="2019">
+                <span>TCC · 2019</span>
+                <h4>Programa computacional para a seleção de conjuntos trator-semeadora-adubadora</h4>
+                <p>MEDEIROS, D. G. S; CREPALDI, F. P.</p>
+                <small>Orientação de Cristiano Márcio Alves de Souza</small>
+            </article>
+            <article data-modalidade="Mestrado" data-ano="2018">
+                <span>Mestrado · 2018</span>
+                <h4>Programa computacional para predizer a probabilidade de ocorrência de dias favoráveis ao trabalho com máquinas agrícolas</h4>
+                <p>Jimmy Cristian Alegre</p>
+                <small>Orientação de Cristiano Márcio Alves de Souza</small>
+            </article>
+            <article data-modalidade="Doutorado" data-ano="2018">
+                <span>Doutorado · 2018</span>
+                <h4>Atributos físicos e desempenho de cultivares de cana-de-açúcar em um latossolo vermelho distroférrico submetido a dois sistemas de preparo</h4>
+                <p>Sálvio Napoleão Soares Arcoverde</p>
+                <small>Orientação de Cristiano Márcio Alves de Souza</small>
+            </article>
+            <article data-modalidade="Iniciação científica" data-ano="2018">
+                <span>Iniciação científica · 2018</span>
+                <h4>Produção de variedades de cana-de-açúcar em sistemas de preparo convencional e reduzido do solo</h4>
+                <p>Paulo Alexandre Graciano Maciak</p>
+                <small>Orientação de Cristiano Márcio Alves de Souza</small>
+            </article>
+            <article data-modalidade="TCC" data-ano="2018">
+                <span>TCC · 2018</span>
+                <h4>Uso de redes neurais artificiais na predição de eficiências na colheita semimecanizada do feijão</h4>
+                <p>Marcondes de Souza Padilha</p>
+                <small>Orientação de Cristiano Márcio Alves de Souza</small>
+            </article>
+            <article data-modalidade="TCC" data-ano="2018">
+                <span>TCC · 2018</span>
+                <h4>Intervalo hídrico ótimo de um solo submetido a dois preparos conservacionistas para a produção de cana-de-açúcar</h4>
+                <p>Andrés Hideki Tanaka Suárez</p>
+                <small>Orientação de Cristiano Márcio Alves de Souza</small>
+            </article>
+            <article data-modalidade="TCC" data-ano="2018">
+                <span>TCC · 2018</span>
+                <h4>Modelagem e construção de um dispositivo para auxiliar o sistema de corte de palhada de semeadora-adubadora</h4>
+                <p>Fabrício José Meurer &amp; Leonardo da Silva Reginaldo</p>
+                <small>Orientação de Cristiano Márcio Alves de Souza</small>
+            </article>
+            <article data-modalidade="TCC" data-ano="2018">
+                <span>TCC · 2018</span>
+                <h4>Desenvolvimento de um sistema de aquisição de dados para monitoramento do desempenho de tratores agrícolas</h4>
+                <p>Paulo Alexandre Graciano Maciak</p>
+                <small>Orientação de Cristiano Márcio Alves de Souza</small>
+            </article>
+            <article data-modalidade="Doutorado" data-ano="2017">
+                <span>Doutorado · 2017</span>
+                <h4>Cultivares de soja e milho semeados sob sucessão em solo de várzea com e sem camalhões</h4>
+                <p>José Assis de Lara Júnior</p>
+                <small>Orientação de Cristiano Márcio Alves de Souza</small>
+            </article>
+            <article data-modalidade="TCC" data-ano="2017">
+                <span>TCC · 2017</span>
+                <h4>Desempenho de semeadora-adubadora em função de sulcadores, profundidades e velocidades de operação</h4>
+                <p>Mateus de Oliveira Coaresma e Nélio Rodrigo Ojeda Canteiro</p>
+                <small>Orientação de Cristiano Márcio Alves de Souza</small>
+            </article>
+            <article data-modalidade="TCC" data-ano="2017">
+                <span>TCC · 2017</span>
+                <h4>Tecnologias para motores diesel visando redução de emissão de poluentes</h4>
+                <p>Guilherme Menezes Simon</p>
+                <small>Orientação de Cristiano Márcio Alves de Souza</small>
+            </article>
+            <article data-modalidade="Iniciação científica" data-ano="2017">
+                <span>Iniciação científica · 2017</span>
+                <h4>Atributos físicos do solo em colheita mecanizada de cana crua</h4>
+                <p>Weslley Rodrigues Santos</p>
+                <small>Orientação de Cristiano Márcio Alves de Souza</small>
+            </article>
+            <article data-modalidade="Iniciação científica" data-ano="2017">
+                <span>Iniciação científica · 2017</span>
+                <h4>Resistência do solo à penetração em área de colheita mecanizada de cana crua</h4>
+                <p>Paulo Alexandre Graciano Maciak</p>
+                <small>Orientação de Cristiano Márcio Alves de Souza</small>
+            </article>
+            <article data-modalidade="Mestrado" data-ano="2016">
+                <span>Mestrado · 2016</span>
+                <h4>Modelagem matemática para alocação de variedades, épocas de plantio e colheita de cana-de-açúcar</h4>
+                <p>Gerson Schaffer</p>
+                <small>Orientação de Cristiano Márcio Alves de Souza</small>
+            </article>
+            <article data-modalidade="TCC" data-ano="2016">
+                <span>TCC · 2016</span>
+                <h4>Avaliação do nível de ruído emitido por dois tratores agrícolas</h4>
+                <p>Gilmar Martinelli Junior e Ricardo Rodrigues da Silva</p>
+                <small>Orientação de Cristiano Márcio Alves de Souza</small>
+            </article>
+            <article data-modalidade="Iniciação científica" data-ano="2016">
+                <span>Iniciação científica · 2016</span>
+                <h4>Validação de modelo e teste de programa de computador para simular a capacidade tratória de conjunto trator-enleirador de palhiço da cana-de-açúcar</h4>
+                <p>Paulo Alexandre Graciano Maciak</p>
+                <small>Orientação de Cristiano Márcio Alves de Souza</small>
+            </article>
+            <article data-modalidade="Mestrado" data-ano="2015">
+                <span>Mestrado · 2015</span>
+                <h4>Desempenho operacional de um conjunto trator-enfardadora de palhiço da cana-de-açúcar</h4>
+                <p>Eduardo Zanetti Lage</p>
+                <small>Orientação de Cristiano Márcio Alves de Souza</small>
+            </article>
+            <article data-modalidade="Doutorado" data-ano="2015">
+                <span>Doutorado · 2015</span>
+                <h4>Desempenho agronômico de cana-soca submetida a diferentes manejos e níveis de palhiço</h4>
+                <p>João Alfredo Neto da Silva</p>
+                <small>Orientação de Cristiano Márcio Alves de Souza</small>
+            </article>
+            <article data-modalidade="Pós-doutorado" data-ano="2015">
+                <span>Pós-doutorado · 2015</span>
+                <h4>Tecnologia de aplicação aérea para o uso de maturadores em cana-de-açúcar</h4>
+                <p>Jackeline Matos do Nascimento</p>
+                <small>Supervisão de Cristiano Márcio Alves de Souza</small>
+            </article>
+            <article data-modalidade="Iniciação científica" data-ano="2015">
+                <span>Iniciação científica · 2015</span>
+                <h4>Desenvolvimento de um programa de computador para predizer a capacidade tratória de trator operando no enleiramento do palhiço da cana-de-açúcar</h4>
+                <p>Paulo Alexandre Graciano Maciak</p>
+                <small>Orientação de Cristiano Márcio Alves de Souza</small>
+            </article>
         </div>
     </section>
-    <p>Fonte: <a href="https://busca-cv-lattes.cnpq.br/curriculo/4203780407747090">Currículo Lattes de Cristiano Márcio Alves de Souza</a>, atualizado em 02/12/2026.</p>
+    <p>Fonte: <a href="https://busca-cv-lattes.cnpq.br/curriculo/4203780407747090">Currículo Lattes de Cristiano Márcio Alves de Souza</a>, atualizado em 11/12/2026.</p>
 </section>
 
 <footer>

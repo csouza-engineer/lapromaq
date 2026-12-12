@@ -32,6 +32,10 @@
         .painel-card .participacao { margin-top: auto; padding-top: 16px; border-top: 1px solid #d9e3ea; }
         .participacao strong { display: block; color: var(--azul); }
         .painel-busca { min-width: 0; }
+        #historico-projetos { margin: 36px 0; color: var(--azul); }
+        #historico-projetos .painel-grade { grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: 14px; }
+        #historico-projetos article { padding: 16px; min-height: 0; border-top-width: 2px; }
+        #historico-projetos h3 { font-size: 1rem; line-height: 1.4; margin: 0; }
         .painel-vazio { padding: 24px; text-align: center; color: #42515a; }
         .painel-acesso { margin-top: 24px; padding: 18px 20px; border-radius: 8px; background: var(--azul-claro); color: var(--azul); line-height: 1.55; }
         .painel-acesso a { color: inherit; font-weight: 700; }
@@ -65,10 +69,11 @@
             <input class="painel-busca" id="busca-projetos" type="search" placeholder="Buscar por tema" aria-label="Buscar por tema">
             <button class="painel-filtro" type="button" data-filtro="todos" aria-pressed="true">Todos</button>
             <button class="painel-filtro" type="button" data-filtro="precisao" aria-pressed="false">Agricultura de precisão</button>
-            <button class="painel-filtro" type="button" data-filtro="energia" aria-pressed="false">Bioenergia</button>
+            <button class="painel-filtro" type="button" data-filtro="mecanizacao" aria-pressed="false">Mecanização</button>
+            <button class="painel-filtro" type="button" data-filtro="energia" aria-pressed="false">Energia e bioenergia</button>
         </div>
         <div class="painel-grade" id="grade-projetos">
-            <article class="painel-card" data-categorias="precisao" data-texto="agricultura digital mecanização">
+            <article class="painel-card" data-categorias="precisao mecanizacao" data-texto="agricultura digital mecanização">
                 <p class="situacao">Em andamento desde 2018</p>
                 <h2>Análise multivariada, modelagem matemática aplicada e desenvolvimento de equipamentos para a agricultura de precisão</h2>
                 <p>O projeto investiga como delimitar zonas de manejo em lavouras de soja e milho e avaliar se essas zonas permanecem estáveis entre safras. A equipe combina mapas de produtividade com dados do solo e do desempenho das máquinas na semeadura.</p>
@@ -79,7 +84,7 @@
                 </details>
                 <p class="participacao"><strong>20 estudantes</strong>10 de graduação · 8 de mestrado acadêmico · 2 de doutorado</p>
             </article>
-            <article class="painel-card" data-categorias="energia" data-texto="bioenergia mecanização">
+            <article class="painel-card" data-categorias="energia mecanizacao" data-texto="bioenergia mecanização">
                 <p class="situacao">Em andamento desde 2018</p>
                 <h2>Desempenho operacional e agronômico da cultura da cana-de-açúcar para produção de bioetanol e bioeletricidade</h2>
                 <p>O projeto avalia e modela o desempenho das operações de recolhimento do palhiço da cana-de-açúcar. A pesquisa abrange também a logística de plantio e colheita e o comportamento dos atributos físicos do solo nas áreas cultivadas.</p>
@@ -90,6 +95,44 @@
                 <p class="participacao"><strong>9 estudantes</strong>6 de graduação · 2 de mestrado acadêmico · 1 de doutorado</p>
             </article>
         </div>
+        <section id="historico-projetos">
+            <h2>Projetos concluídos</h2>
+            <p>Projetos iniciados antes da inauguração do Lapromaq que permaneceram ativos em 2015 ou nos anos seguintes.</p>
+            <div class="painel-grade">
+                <article class="painel-card" data-categorias="energia" data-texto="projeto concluído">
+                    <p class="situacao">2012–2019</p>
+                    <h3>Estudos agronômicos, biológicos, químicos e tecnológicos de cana-de-açúcar para produção de bioetanol</h3>
+                </article>
+                <article class="painel-card" data-categorias="energia mecanizacao" data-texto="projeto concluído">
+                    <p class="situacao">2013–2018</p>
+                    <h3>Estudo energético da semeadura mecanizada de oleaginosas em plantio direto</h3>
+                </article>
+                <article class="painel-card" data-categorias="mecanizacao" data-texto="projeto concluído">
+                    <p class="situacao">2013–2016</p>
+                    <h3>Atributos da relação máquina-solo-planta em função da velocidade e dos sistemas de cultivos</h3>
+                </article>
+                <article class="painel-card" data-categorias="energia mecanizacao" data-texto="projeto concluído">
+                    <p class="situacao">2013–2016</p>
+                    <h3>Motores de Combustão Interna 2 Tempos: eficiência e curvas características operando com diferentes misturas combustíveis</h3>
+                </article>
+                <article class="painel-card" data-categorias="energia" data-texto="projeto concluído">
+                    <p class="situacao">2008–2016</p>
+                    <h3>BRJATROPHA - Pesquisa, desenvolvimento e inovação (PD&amp;I) em pinhão manso (Jatropha Curcas L.) para a produção de biodiesel</h3>
+                </article>
+                <article class="painel-card" data-categorias="energia mecanizacao" data-texto="projeto concluído">
+                    <p class="situacao">2013–2015</p>
+                    <h3>Desempenho operacional de um sistema de recolhimento de palhiço da cana-de-açúcar na Região da Grande Dourados</h3>
+                </article>
+                <article class="painel-card" data-categorias="energia mecanizacao" data-texto="projeto concluído">
+                    <p class="situacao">2013–2015</p>
+                    <h3>Tecnologia de aplicação aérea para o uso de maturadores em cana-de-açúcar</h3>
+                </article>
+                <article class="painel-card" data-categorias="energia" data-texto="projeto concluído">
+                    <p class="situacao">2011–2015</p>
+                    <h3>Desempenho agronômico de cana-soca submetida a diferentes manejos e níveis de palhiço</h3>
+                </article>
+            </div>
+        </section>
         <p class="painel-vazio" id="mensagem-vazia" hidden>Nenhum projeto encontrado para esta busca.</p>
         <p class="painel-acesso">Para conhecer as linhas de pesquisa do laboratório, consulte <a href="pesquisa.html">Linhas de Pesquisa</a>.</p>
     </section>
@@ -115,6 +158,8 @@
             card.hidden = !(correspondeCategoria && correspondeBusca);
             if (!card.hidden) visiveis++;
         });
+        const historico = document.getElementById('historico-projetos');
+        historico.hidden = !historico.querySelector('article:not([hidden])');
         vazio.hidden = visiveis > 0;
     }
     filtros.forEach(botao => botao.addEventListener('click', () => {
