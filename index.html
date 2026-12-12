@@ -6,7 +6,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Lapromaq - Laboratório de Projeto de Máquinas</title>
     <link rel="stylesheet" href="assets/css/style.css?v=20261212-1">
-    <script src="assets/js/menu.js" defer></script>
+    <meta name="description" content="Conheça o Laboratório de Projeto de Máquinas da FCA/UFGD, seus projetos, orientações, softwares e publicações em engenharia agrícola.">
+    <link rel="stylesheet" href="assets/css/inicio.css">
+    <script src="assets/js/inicio.js" defer></script>
 </head>
 
 <body>
@@ -14,7 +16,7 @@
 <header>
     <img src="images/lapromaq-logo.png" alt="Logo LAPROMAQ">
     <nav id="menu">
-        <a href="index.html">Início</a>
+        <a href="index.html" aria-current="page">Início</a>
         <a href="equipe.html">Equipe</a>
         <a href="pesquisa.html">Pesquisa</a>
         <a href="infraestrutura.html">Infraestrutura</a>
@@ -23,50 +25,95 @@
         <a href="painel.html">Projetos</a>
         <a href="contato.html">Contato</a>
     </nav>
-    <button class="menu-btn" onclick="toggleMenu()">☰</button>
+    <button class="menu-btn" type="button" aria-controls="menu" aria-expanded="false" aria-label="Menu">☰</button>
 </header>
 
-<section class="hero">
-    <h1>Laboratório de Projeto de Máquinas</h1>
-    <p>Faculdade de Ciências Agrárias – UFGD</p>
-</section>
-
-<section class="sobre">
-    <h2>Bem-vindo ao Lapromaq</h2>
-    <p>
-        O Lapromaq é um laboratório dedicado ao desenvolvimento, análise e inovação em 
-        máquinas e sistemas agrícolas, com foco em engenharia aplicada, modelagem, simulação 
-        e tecnologias para o setor agroindustrial.
-    </p>
-</section>
-
-<section class="cards">
-    <div class="card">
-        <h3>Máquinas e Implementos Agrícolas</h3>
-        <p>Estudos, análises e desenvolvimento de soluções para mecanização agrícola.</p>
-    </div>
-
-    <div class="card">
-        <h3>Engenharia de Sistemas Agrícolas</h3>
-        <p>Integração de tecnologias para otimização de processos produtivos.</p>
-    </div>
-
-    <div class="card">
-        <h3>Modelagem e Simulação</h3>
-        <p>Simulação matemática aplicada a sistemas agroindustriais.</p>
-    </div>
-
-    <div class="card">
-        <h3>Inovação Tecnológica</h3>
-        <p>Desenvolvimento de softwares, protótipos e soluções inovadoras.</p>
-    </div>
-</section>
-
-
+<main>
+    <section class="capa">
+        <div class="miolo">
+            <p class="selo">FCA · UFGD &nbsp; / &nbsp; Dourados, MS</p>
+            <h1>Laboratório de<br>Projeto de Máquinas</h1>
+            <p class="lema">Engenharia, tecnologia e inovação para a agricultura</p>
+            <div class="acoes">
+                <a href="pesquisa.html#orientacoes">Conheça as pesquisas</a>
+                <a href="softwares.html">Explore os softwares</a>
+            </div>
+        </div>
+    </section>
+    <section class="miolo numeros" aria-label="Lapromaq em números">
+        <a href="#sobre"><strong>2015</strong>Ano de inauguração</a>
+        <a href="painel.html"><strong data-contar=".painel-card">10</strong>Projetos de pesquisa</a>
+        <a href="pesquisa.html#orientacoes"><strong data-contar="#orientacoes article">70</strong>Orientações e supervisões</a>
+        <a href="softwares.html"><strong data-contar=".catalogo .registro">6</strong>Softwares registrados</a>
+    </section>
+    <section class="miolo bloco" id="sobre">
+        <div class="apresentacao">
+            <div><p class="selo">Sobre o Lapromaq</p><h2>Da sala de aula ao campo</h2></div>
+            <div>
+                <p>Desde 2015, o Laboratório de Projeto de Máquinas da Faculdade de Ciências Agrárias da Universidade Federal da Grande Dourados reúne estudantes e pesquisadores em atividades de ensino, pesquisa e extensão.</p>
+                <p>Na bancada e no campo, a equipe testa protótipos e mede o desempenho de máquinas. Com esses dados, desenvolve modelos e softwares para resolver problemas como o ajuste da lastragem de tratores e o controle da altura de corte de colhedoras.</p>
+                <a class="mais" href="equipe.html">Conheça a equipe</a>
+            </div>
+        </div>
+        <h2>Áreas de atuação</h2>
+        <div class="grade areas">
+            <a href="infraestrutura.html">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h18 M4 16L16 4l4 4L8 20H4z M13 7l4 4 M4 4h5 M4 4v5"/></svg>
+                <h3>Projeto de máquinas</h3>
+                <p>Do desenho ao protótipo, projetamos e ensaiamos máquinas e implementos agrícolas.</p>
+            </a>
+            <a href="painel.html">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 15a5 5 0 1 0 10 0a5 5 0 1 0-10 0 M15 17a3 3 0 1 0 6 0a3 3 0 1 0-6 0 M6 10V5h7l2 6h5v3 M4 5h10 M12 17h3 M18 11V7"/></svg>
+                <h3>Mecanização agrícola</h3>
+                <p>Avaliamos a tração, o consumo de energia e a qualidade das operações no campo.</p>
+            </a>
+            <a href="pesquisa.html#orientacoes">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18 M6 16C10 16 9 7 13 10s5 2 8-6"/></svg>
+                <h3>Modelagem e simulação</h3>
+                <p>Usamos modelos matemáticos para prever o desempenho de máquinas e processos agroindustriais.</p>
+            </a>
+            <a href="painel.html">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6l7-3 6 3 7-3v15l-7 3-6-3-7 3z M9 3v15 M15 6v15"/></svg>
+                <h3>Agricultura digital e de precisão</h3>
+                <p>Mapeamos a variabilidade do solo e da produção para delimitar zonas de manejo.</p>
+            </a>
+            <a href="softwares.html">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l-5 5 5 5 M17 7l5 5-5 5 M14 4l-4 16"/></svg>
+                <h3>Desenvolvimento de softwares</h3>
+                <p>Criamos programas para dimensionar equipamentos e planejar operações agrícolas.</p>
+            </a>
+            <a href="softwares.html#agriheadersim">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3v7m0 4v7M12 3v12m0 4v2M20 3v3m0 4v11 M2 10h4v4H2z M10 15h4v4h-4z M18 6h4v4h-4z"/></svg>
+                <h3>Automação e instrumentação</h3>
+                <p>Integramos sensores e sistemas de controle para medir e ajustar o trabalho das máquinas.</p>
+            </a>
+        </div>
+    </section>
+    <section class="tecnologias">
+        <div class="miolo bloco">
+            <div class="titulo"><h2>Tecnologias em destaque</h2><a href="softwares.html" class="mais">Todos os softwares</a></div>
+            <div class="grade">
+                <a href="softwares.html#entalytics"><span class="selo">Pós-colheita</span><h3>Entalytics</h3><p>Estima a energia necessária para retirar água de grãos e sementes durante a secagem.</p></a>
+                <a href="softwares.html#spraydynamics"><span class="selo">Pulverização</span><h3>SprayDynamics</h3><p>Simula como o clima afeta a pulverização e calcula o desempenho operacional e o consumo de energia.</p></a>
+                <a href="softwares.html#lastropro"><span class="selo">Tração</span><h3>LastroPRO</h3><p>Calcula a quantidade de lastro e sua distribuição entre os eixos do trator agrícola.</p></a>
+            </div>
+        </div>
+    </section>
+    <section class="miolo bloco">
+        <div class="titulo"><h2>Publicações em destaque</h2><a class="mais" href="publicacoes.html">Todas as publicações</a></div>
+        <div class="grade livros">
+            <a href="publicacoes.html#geotecnologias"><img src="images/livro-geotec.webp" alt="" loading="lazy"><h3>Geotecnologias aplicadas aos sistemas de produção agrícola</h3></a>
+            <a href="publicacoes.html#lupulo"><img src="images/livro-lupulo.jpg" alt="" loading="lazy"><h3>Análise de imagens e sons como uma perspectiva de inovação na pós-colheita do lúpulo</h3></a>
+            <a href="publicacoes.html#propriedade-intelectual"><img class="manual" src="images/manual-propriedade-intelectual.jpg" alt="" loading="lazy"><h3>Manual de propriedade intelectual</h3></a>
+        </div>
+    </section>
+</main>
 <footer>
-
-  <p>© Lapromaq – Laboratório de Projeto de Máquinas – FCA – UFGD</p>
+    <div class="miolo">
+        <div><img src="images/lapromaq-logo.png" alt="Lapromaq"><p>© 2015–<span id="ano">2026</span> · FCA/UFGD</p></div>
+        <address>Faculdade de Ciências Agrárias<br>Caixa Postal 322 · CEP 79.804-970<br>Dourados, MS · Brasil<br><a href="mailto:fca.lapromaq@ufgd.edu.br">fca.lapromaq@ufgd.edu.br</a></address>
+        <div><a href="https://www.ufgd.edu.br/">UFGD</a><br><a href="https://www.ufgd.edu.br/faculdade/fca/index">Faculdade de Ciências Agrárias</a><br><a href="https://dgp.cnpq.br/dgp/espelhogrupo/3182393486865008">Grupo de pesquisa no CNPq</a><br><a href="contato.html">Como chegar</a></div>
+    </div>
 </footer>
-
 </body>
 </html>
