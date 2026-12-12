@@ -2,8 +2,24 @@
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Publicações - Lapromaq</title>
     <link rel="stylesheet" href="assets/css/style.css">
+    <style>
+        .publicacoes { width: min(1060px, 92%); margin: 40px auto 60px; color: #0a2a43; }
+        .publicacoes h1 { margin: 0 0 32px; text-align: center; }
+        .livro { display: grid; grid-template-columns: 28% 1fr; gap: 32px; padding: 28px; align-items: start; }
+        .livro img { width: 100%; height: auto; box-shadow: 0 4px 12px #0a2a4326; }
+        .livro h3 { margin: 0; font-size: clamp(1.3rem, 2.3vw, 1.7rem); line-height: 1.25; }
+        .livro p { line-height: 1.55; color: #354853; }
+        .livro a { color: #075d70; }
+        .livro .editora { display: inline-block; padding: 12px 18px; border-radius: 6px; background: #0a2a43; color: white; text-decoration: none; }
+        .livro .editora:hover { background: #075d70; }
+        @media (max-width: 700px) {
+            .livro { grid-template-columns: 1fr; padding: 20px; gap: 24px; }
+            .livro img { max-width: 210px; justify-self: center; }
+        }
+    </style>
     <script src="assets/js/menu.js" defer></script>
 </head>
 <body>
@@ -22,10 +38,24 @@
     <button class="menu-btn" onclick="toggleMenu()">☰</button>
 </header>
 
-<section class="sobre">
-    <h2>Publicações</h2>
-    <p>Artigos, trabalhos e produções científicas serão listados aqui.</p>
-</section>
+<main class="publicacoes">
+    <h1>Publicações</h1>
+    <section>
+        <h2>Livros</h2>
+        <article class="card livro">
+            <img src="images/livro-geotec.webp" alt="Capa do livro com um drone pulverizando uma lavoura de milho">
+            <div>
+                <h3>Geotecnologias aplicadas aos sistemas de produção agrícola: fundamentos, tecnologias e aplicações</h3>
+                <p><strong>Editora Novus</strong> · 2026 · 1ª edição · 60 páginas</p>
+                <p>O livro apresenta aplicações do sensoriamento remoto e da agricultura de precisão. Mostra como drones, máquinas autônomas e plataformas de gestão ajudam a coletar e usar dados para tomar decisões no campo.</p>
+                <p><strong>Autores:</strong> Leonardo França da Silva, Cristiano Marcio Alves de Souza, Victor Crespo de Oliveira, Marco Antônio da Fonseca Maltez, Cássio Furtado Lima, Luciano José Minette, Marina Rolim Bilich Neumann, Filipe Bittencourt Machado de Souza e Eduarda Nogueira Cavalcante.</p>
+                <p><strong>ISBN</strong> 978-65-84364-75-2<br>
+                    <strong>DOI</strong> <a href="https://doi.org/10.29327/5894731">10.29327/5894731</a></p>
+                <a class="editora" href="https://editoranovus.com.br/geotecnologias-aplicadas-aos-sistemas-de-producao-agricola-fundamentos-tecnologias-e-aplicacoes/">Acessar livro na Editora Novus</a>
+            </div>
+        </article>
+    </section>
+</main>
 
 <footer>
     <p>© Lapromaq – Laboratório de Projeto de Máquinas – FCA – UFGD</p>
