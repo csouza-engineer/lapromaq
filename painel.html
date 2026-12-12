@@ -3,30 +3,38 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Frentes públicas de pesquisa, desenvolvimento e inovação do Lapromaq.">
-    <title>Painel de Projetos - Lapromaq</title>
+    <meta name="description" content="Pesquisas do Lapromaq em projeto e automação de máquinas agrícolas, agricultura digital, interação máquina–solo–planta e simulação de sistemas agroindustriais.">
+    <title>Projetos de pesquisa - Lapromaq</title>
     <link rel="stylesheet" href="assets/css/style.css?v=20261212-1">
     <script src="assets/js/menu.js" defer></script>
     <style>
         .painel-page { --azul: #0a2a43; --azul-claro: #e8f0f5; }
-        .painel-hero { padding: 46px 24px 34px; background: linear-gradient(135deg, #0a2a43, #174e70); color: #fff; }
+        .painel-hero { padding: 46px 0 34px; text-align: center; background: linear-gradient(135deg, #0a2a43, #174e70); color: #fff; }
         .painel-hero-inner, .painel-conteudo { width: min(1120px, 100% - 40px); margin: 0 auto; }
         .painel-hero h1 { margin: 0 0 10px; font-size: clamp(2rem, 4vw, 2.8rem); }
-        .painel-hero p { max-width: 720px; margin: 0; line-height: 1.65; color: #e3edf3; }
+        .painel-hero p { max-width: 900px; margin: 0 auto; line-height: 1.65; color: #e3edf3; }
         .painel-conteudo { padding: 28px 0 48px; }
         .painel-controles { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-bottom: 22px; }
         .painel-busca { flex: 1 1 240px; min-height: 42px; padding: 0 13px; border: 1px solid #cbd5dc; border-radius: 7px; font: inherit; }
         .painel-filtro { min-height: 40px; padding: 0 14px; border: 1px solid #b9c8d2; border-radius: 999px; background: #fff; color: var(--azul); font: inherit; cursor: pointer; }
         .painel-filtro[aria-pressed="true"], .painel-filtro:hover { border-color: var(--azul); background: var(--azul); color: #fff; }
-        .painel-grade { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 285px), 1fr)); gap: 18px; }
+        .painel-grade { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 430px), 1fr)); gap: 18px; }
         .painel-card { display: flex; flex-direction: column; min-height: 190px; padding: 22px; border-radius: 9px; border-top: 4px solid var(--azul); background: #fff; box-shadow: 0 2px 10px #0a2a4312; }
         .painel-card h2 { margin: 0 0 9px; color: var(--azul); font-size: 1.18rem; }
         .painel-card p { margin: 0; color: #42515a; line-height: 1.6; }
-        .painel-tag { align-self: flex-start; margin-top: auto; padding-top: 18px; color: #496779; font-size: .82rem; font-weight: 700; }
+        .painel-card[hidden] { display: none; }
+        .painel-card h2 { font-size: 1.3rem; line-height: 1.35; margin-bottom: 14px; }
+        .painel-card .situacao { color: #076b62; font-weight: bold; font-size: .9rem; margin-bottom: 12px; }
+        .painel-card details { margin: 16px 0; }
+        .painel-card summary { color: var(--azul); cursor: pointer; font-weight: bold; }
+        .painel-card details p { margin-top: 10px; }
+        .painel-card .participacao { margin-top: auto; padding-top: 16px; border-top: 1px solid #d9e3ea; }
+        .participacao strong { display: block; color: var(--azul); }
+        .painel-busca { min-width: 0; }
         .painel-vazio { padding: 24px; text-align: center; color: #42515a; }
         .painel-acesso { margin-top: 24px; padding: 18px 20px; border-radius: 8px; background: var(--azul-claro); color: var(--azul); line-height: 1.55; }
         .painel-acesso a { color: inherit; font-weight: 700; }
-        @media (max-width: 768px) { .painel-hero { padding: 34px 20px; } .painel-conteudo { width: calc(100% - 32px); } }
+        @media (max-width: 768px) { .painel-hero { padding: 34px 0; } .painel-hero-inner, .painel-conteudo { width: calc(100% - 32px); } }
     </style>
 </head>
 <body class="painel-page">
@@ -47,51 +55,41 @@
 <main>
     <section class="painel-hero">
         <div class="painel-hero-inner">
-            <h1>Painel de Projetos</h1>
-            <p>Uma visão pública das frentes de pesquisa, desenvolvimento e inovação do Lapromaq em máquinas e sistemas agrícolas.</p>
+            <h1>Projetos de pesquisa</h1>
+            <p>O Lapromaq projeta, desenvolve e avalia máquinas agrícolas, sistemas de automação e softwares para a agricultura digital. A equipe combina ensaios de laboratório e de campo com modelagem matemática e simulação computacional para estudar a interação máquina–solo–planta e melhorar o desempenho operacional e a eficiência energética de sistemas agrícolas e agroindustriais.</p>
         </div>
     </section>
-    <section class="painel-conteudo" aria-label="Frentes de atuação">
-        <div class="painel-controles" aria-label="Pesquisar e filtrar frentes">
-            <input class="painel-busca" id="busca-frentes" type="search" placeholder="Buscar por tema" aria-label="Buscar por tema">
-            <button class="painel-filtro" type="button" data-filtro="todos" aria-pressed="true">Todas</button>
-            <button class="painel-filtro" type="button" data-filtro="mecanizacao" aria-pressed="false">Mecanização</button>
-            <button class="painel-filtro" type="button" data-filtro="digital" aria-pressed="false">Agricultura digital</button>
-            <button class="painel-filtro" type="button" data-filtro="modelagem" aria-pressed="false">Modelagem</button>
+    <section class="painel-conteudo" aria-label="Projetos do Lapromaq">
+        <div class="painel-controles" aria-label="Pesquisar e filtrar projetos">
+            <input class="painel-busca" id="busca-projetos" type="search" placeholder="Buscar por tema" aria-label="Buscar por tema">
+            <button class="painel-filtro" type="button" data-filtro="todos" aria-pressed="true">Todos</button>
+            <button class="painel-filtro" type="button" data-filtro="precisao" aria-pressed="false">Agricultura de precisão</button>
+            <button class="painel-filtro" type="button" data-filtro="energia" aria-pressed="false">Bioenergia</button>
         </div>
-        <div class="painel-grade" id="grade-frentes">
-            <article class="painel-card" data-categorias="mecanizacao" data-texto="máquinas implementos agrícolas mecanização">
-                <h2>Máquinas e implementos agrícolas</h2>
-                <p>Estudo e desenvolvimento de soluções para o desempenho e a operação de máquinas agrícolas.</p>
-                <span class="painel-tag">Mecanização</span>
+        <div class="painel-grade" id="grade-projetos">
+            <article class="painel-card" data-categorias="precisao" data-texto="agricultura digital mecanização">
+                <p class="situacao">Em andamento desde 2018</p>
+                <h2>Análise multivariada, modelagem matemática aplicada e desenvolvimento de equipamentos para a agricultura de precisão</h2>
+                <p>O projeto investiga como delimitar zonas de manejo em lavouras de soja e milho e avaliar se essas zonas permanecem estáveis entre safras. A equipe combina mapas de produtividade com dados do solo e do desempenho das máquinas na semeadura.</p>
+                <details>
+                    <summary>Metodologia</summary>
+                    <p>A pesquisa prevê duas safras consecutivas de avaliação. A equipe utiliza geoestatística e análise multivariada para estudar a variação espacial e temporal dos atributos químicos e físico-mecânicos do solo, da produtividade e das leituras do índice SPAD nas folhas.</p>
+                    <p>O estudo também inclui a modelagem do comportamento dinâmico das máquinas na semeadura. O índice Kappa permite comparar a distribuição espacial das zonas identificadas nos diferentes mapas com a dos mapas de produtividade usados como referência.</p>
+                </details>
+                <p class="participacao"><strong>20 estudantes</strong>10 de graduação · 8 de mestrado acadêmico · 2 de doutorado</p>
             </article>
-            <article class="painel-card" data-categorias="mecanizacao modelagem" data-texto="interação máquina solo planta tração desempenho">
-                <h2>Interação máquina–solo–planta</h2>
-                <p>Análise das relações entre conjuntos mecanizados, condições do solo e sistemas de produção.</p>
-                <span class="painel-tag">Mecanização · Modelagem</span>
-            </article>
-            <article class="painel-card" data-categorias="digital" data-texto="agricultura digital sensores dados precisão">
-                <h2>Agricultura digital</h2>
-                <p>Aplicação de dados, sensores e recursos digitais ao acompanhamento e à tomada de decisão no campo.</p>
-                <span class="painel-tag">Agricultura digital</span>
-            </article>
-            <article class="painel-card" data-categorias="modelagem" data-texto="modelagem simulação sistemas agrícolas">
-                <h2>Modelagem e simulação</h2>
-                <p>Representação e simulação de processos agrícolas para apoiar análises e aprimorar sistemas.</p>
-                <span class="painel-tag">Modelagem</span>
-            </article>
-            <article class="painel-card" data-categorias="digital modelagem" data-texto="controle automação sistemas mecanizados">
-                <h2>Controle e automação</h2>
-                <p>Estudo de estratégias de controle e automação aplicadas a operações e equipamentos agrícolas.</p>
-                <span class="painel-tag">Agricultura digital · Modelagem</span>
-            </article>
-            <article class="painel-card" data-categorias="modelagem" data-texto="sistemas agroindustriais simulação processos">
-                <h2>Sistemas agroindustriais</h2>
-                <p>Análise e otimização de sistemas e processos relacionados às cadeias agroindustriais.</p>
-                <span class="painel-tag">Modelagem</span>
+            <article class="painel-card" data-categorias="energia" data-texto="bioenergia mecanização">
+                <p class="situacao">Em andamento desde 2018</p>
+                <h2>Desempenho operacional e agronômico da cultura da cana-de-açúcar para produção de bioetanol e bioeletricidade</h2>
+                <p>O projeto avalia e modela o desempenho das operações de recolhimento do palhiço da cana-de-açúcar. A pesquisa abrange também a logística de plantio e colheita e o comportamento dos atributos físicos do solo nas áreas cultivadas.</p>
+                <details>
+                    <summary>Financiamento</summary>
+                    <p>Bolsa do Conselho Nacional de Desenvolvimento Científico e Tecnológico (CNPq).</p>
+                </details>
+                <p class="participacao"><strong>9 estudantes</strong>6 de graduação · 2 de mestrado acadêmico · 1 de doutorado</p>
             </article>
         </div>
-        <p class="painel-vazio" id="mensagem-vazia" hidden>Nenhuma frente encontrada para esta busca.</p>
+        <p class="painel-vazio" id="mensagem-vazia" hidden>Nenhum projeto encontrado para esta busca.</p>
         <p class="painel-acesso">Para conhecer as linhas de pesquisa do laboratório, consulte <a href="pesquisa.html">Linhas de Pesquisa</a>.</p>
     </section>
 </main>
@@ -102,16 +100,17 @@
 (() => {
     const cards = [...document.querySelectorAll('.painel-card')];
     const filtros = [...document.querySelectorAll('.painel-filtro')];
-    const busca = document.getElementById('busca-frentes');
+    const busca = document.getElementById('busca-projetos');
     const vazio = document.getElementById('mensagem-vazia');
     let categoria = 'todos';
+    const normalizar = texto => texto.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[-\s]+/g, ' ');
     function atualizar() {
-        const termo = busca.value.trim().toLocaleLowerCase('pt-BR');
+        const termo = normalizar(busca.value.trim());
         let visiveis = 0;
         cards.forEach(card => {
             const categorias = card.dataset.categorias.split(' ');
             const correspondeCategoria = categoria === 'todos' || categorias.includes(categoria);
-            const correspondeBusca = !termo || `${card.dataset.texto} ${card.textContent}`.toLocaleLowerCase('pt-BR').includes(termo);
+            const correspondeBusca = !termo || normalizar(`${card.dataset.texto} ${card.textContent}`).includes(termo);
             card.hidden = !(correspondeCategoria && correspondeBusca);
             if (!card.hidden) visiveis++;
         });
