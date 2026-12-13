@@ -5,6 +5,7 @@
     line-height: 1.45;
 }
 #orientacoes h2, #orientacoes > p { text-align: center; }
+#orientacoes .fonte-acervo { margin: 28px 0 0; color: #586570; font-size: .9rem; line-height: 1.6; }
 #orientacoes h2 { font-size: 2rem; margin-bottom: 0; }
 #orientacoes h3 { font-size: 1.45rem; margin: 28px 0 14px; }
 #orientacoes form:not([hidden]) {
