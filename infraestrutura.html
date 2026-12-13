@@ -25,7 +25,10 @@
         .infra-recursos dl { display: grid; grid-template-columns: minmax(155px, 28%) 1fr; row-gap: 12px; line-height: 1.5; }
         .infra-recursos dd { margin: 0; color: #354853; }
         .infra-recursos dt { font-weight: bold; padding-right: 14px; }
-        .infra-recursos ul { margin: 0; padding: 0 24px 20px 40px; columns: 2 320px; color: #354853; line-height: 1.5; }
+        .disciplinas { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); gap: 20px; padding: 0 20px 20px; }
+        .disciplinas h3 { margin: 0 0 10px; font-size: 1.1rem; line-height: 1.4; }
+        .disciplinas h3 span { display: block; color: #076b74; font-size: .9rem; }
+        .disciplinas ul { margin: 0; padding-left: 20px; color: #354853; line-height: 1.5; }
         .infra-recursos li { break-inside: avoid; padding-bottom: 6px; }
         .infra-recursos a { color: #075d70; }
         @media (max-width: 600px) {
@@ -36,6 +39,12 @@
         .infra-local { margin-top: 24px; padding: 22px; background: #e4eef3; border-radius: 8px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }
         .infra-local a { background: #0a2a43; color: white; padding: 12px 18px; border-radius: 6px; font-weight: bold; text-decoration: none; }
         .infra-local a:hover { background: #075d70; }
+        #normas { padding: 22px; border-left: 5px solid #076b74; border-radius: 8px; background: white; }
+        #normas h2 { margin: 0 0 10px; }
+        #normas ul { padding-left: 20px; color: #354853; line-height: 1.55; }
+        #normas li + li { margin-top: 8px; }
+        #normas a { display: inline-block; background: #076b74; padding: 12px 16px; border-radius: 6px; color: white; font-weight: bold; text-decoration: none; }
+        #normas a:hover, #normas a:focus-visible { background: #0a2a43; }
     </style>
     <script src="assets/js/menu.js" defer></script>
 </head>
@@ -95,7 +104,7 @@
     <section class="infra-recursos">
         <h2>Recursos e atividades de ensino</h2>
         <p>O <a href="https://drive.google.com/drive/folders/1PzqQBKYmEepkiOKOPIDsI7sm9Y1BAT2j">PPC do Bacharelado em Engenharia Agrícola da UFGD (2023)</a>
-            descreve os equipamentos e as disciplinas atendidas pelo Lapromaq na seção 20.2, página 86 do PDF.</p>
+            descreve os equipamentos do Lapromaq e as disciplinas de graduação atendidas pelo laboratório na seção 20.2, página 86 do PDF.</p>
         <details open>
             <summary>Espaço físico e bancadas</summary>
             <p>A sala do laboratório reúne estações de trabalho, um projetor multimídia e duas bancadas didáticas, uma de eletro-hidráulica e outra de elementos de máquinas. O espaço atende a aulas teóricas e práticas, treinamentos e apresentações de projetos.</p>
@@ -125,17 +134,48 @@
         </details>
         <details>
             <summary>Disciplinas atendidas</summary>
-            <ul>
-                <li>Projeto de Máquinas Agrícolas</li>
-                <li>Elementos de Máquinas Agrícolas</li>
-                <li>Representação de Elementos Mecânicos</li>
-                <li>Otimização</li>
-                <li>Engenharia de Sistemas Agrícolas</li>
-                <li>Métodos Numéricos para Engenharia</li>
-                <li>Ergonomia em Máquinas Agrícolas</li>
-                <li>Avaliação do Desempenho de Máquinas Agrícolas</li>
-            </ul>
+            <div class="disciplinas">
+                <div>
+                    <h3><span>Graduação</span>Engenharia Agrícola</h3>
+                    <ul>
+                        <li>Avaliação do Desempenho de Máquinas Agrícolas</li>
+                        <li>Elementos de Máquinas Agrícolas</li>
+                        <li>Engenharia de Sistemas Agrícolas</li>
+                        <li>Ergonomia em Máquinas Agrícolas</li>
+                        <li>Métodos Numéricos para Engenharia</li>
+                        <li>Projeto de Máquinas Agrícolas</li>
+                        <li>Representação de Elementos Mecânicos</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3><span>Pós-graduação</span>Engenharia Agrícola</h3>
+                    <ul>
+                        <li>Agricultura Digital</li>
+                        <li>Otimização</li>
+                        <li>Propriedade Intelectual e Transferência de Tecnologia no Agronegócio</li>
+                        <li>Tópicos Especiais III — Aprendizado de Máquinas na Agricultura</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3><span>Pós-graduação</span>Agronomia</h3>
+                    <ul>
+                        <li>Métodos e Tecnologias de Aplicação de Produtos de Proteção Vegetal</li>
+                        <li>Relação Mecanização e Solos em Sistemas Agrícolas</li>
+                    </ul>
+                </div>
+            </div>
         </details>
+    </section>
+    <section id="normas" aria-labelledby="titulo-normas">
+        <h2 id="titulo-normas">Normas de uso do Lapromaq</h2>
+        <p>O Lapromaq segue as normas gerais dos laboratórios da Faculdade de Ciências Agrárias da UFGD,
+            estabelecidas pela Resolução nº 141/2008 e alteradas pela Resolução nº 177/2010.</p>
+        <ul>
+            <li><strong>Antes da atividade</strong>, conheça os procedimentos, os riscos e as medidas a tomar em caso de acidente. Use os equipamentos de proteção individual adequados à atividade.</li>
+            <li><strong>Para utilizar os equipamentos</strong>, é necessária a presença de uma pessoa habilitada e autorizada pelo responsável técnico ou pelo técnico de laboratório.</li>
+            <li><strong>Ao concluir a atividade</strong>, limpe e conserve o espaço, os materiais e os equipamentos utilizados e dê a destinação adequada aos resíduos.</li>
+        </ul>
+        <a href="https://files.ufgd.edu.br/arquivos/arquivos/78/LABORATORIOS-FCA/A%20Se%C3%A7%C3%A3o/Normas%20para%20Uso%20e%20Funcionamento%20de%20Laborat%C3%B3rios%20da%20FCA%20(RES%20141-08%20e%20177-10%20FCA).pdf" target="_blank" rel="noopener">Consultar normas completas da FCA (PDF, 8 páginas)</a>
     </section>
     <section class="infra-local">
         <div>
