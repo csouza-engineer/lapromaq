@@ -37,8 +37,11 @@
         }
         .infra svg { width: 36px; height: 36px; stroke: #076b74; stroke-width: 1.5; fill: none; stroke-linejoin: round; stroke-linecap: round; margin-bottom: 12px; }
         .infra-local { margin-top: 24px; padding: 22px; background: #e4eef3; border-radius: 8px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }
-        .infra-local a { background: #0a2a43; color: white; padding: 12px 18px; border-radius: 6px; font-weight: bold; text-decoration: none; }
-        .infra-local a:hover { background: #075d70; }
+        .infra-local > div { flex: 1 1 420px; }
+        .infra-local p a { color: #075d70; }
+        .infra-local > a { background: #0a2a43; color: white; padding: 12px 18px; border-radius: 6px; font-weight: bold; text-decoration: none; }
+        .infra-local > a:hover, .infra-local > a:focus-visible { background: #075d70; }
+        #pnipe { margin-bottom: 24px; }
         #normas { padding: 22px; border-left: 5px solid #076b74; border-radius: 8px; background: white; }
         #normas h2 { margin: 0 0 10px; }
         #normas ul { padding-left: 20px; color: #354853; line-height: 1.55; }
@@ -168,6 +171,13 @@
             </div>
         </details>
     </section>
+    <section class="infra-local" id="pnipe" aria-labelledby="titulo-pnipe">
+        <div>
+            <h2 id="titulo-pnipe">Lapromaq na PNIPE</h2>
+            <p>Na Plataforma Nacional de Infraestrutura de Pesquisa (PNIPE) do MCTI, consulte as áreas de atuação do Lapromaq, os equipamentos cadastrados e os contatos da equipe para propor parcerias de pesquisa.</p>
+        </div>
+        <a href="https://pnipe.mcti.gov.br/laboratory/45551" target="_blank" rel="noopener">Ver cadastro na PNIPE</a>
+    </section>
     <section id="normas" aria-labelledby="titulo-normas">
         <h2 id="titulo-normas">Normas de uso do Lapromaq</h2>
         <p>O Lapromaq segue as normas gerais dos laboratórios da Faculdade de Ciências Agrárias da UFGD,
@@ -182,7 +192,7 @@
     <section class="infra-local">
         <div>
             <h2>Onde fica o laboratório</h2>
-            <p>Prédio da Engenharia Agrícola · FCA/UFGD · Dourados, MS</p>
+            <p>O Lapromaq fica no prédio de Laboratórios de Engenharia Agrícola da FCA/UFGD, em Dourados (MS), <a href="https://portal.ufgd.edu.br/noticias/gestao-atual-faz-entrega-de-ultimas-obras-no-campus" target="_blank" rel="noopener">inaugurado em 3 de junho de 2015</a>.</p>
         </div>
         <a href="contato.html">Ver mapa e contato</a>
     </section>
