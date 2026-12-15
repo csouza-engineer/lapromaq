@@ -24,8 +24,9 @@
         details p { margin-top: 10px; }
         aside { margin-top: 26px; background: #e4eef3; padding: 24px; border-radius: 8px; }
         aside h2 { margin-top: 0; font-size: 1.2rem; }
-        aside a { display: inline-block; margin-top: 16px; padding: 12px 18px; border-radius: 6px; color: white; background: #0a2a43; font-weight: bold; text-decoration: none; }
-        aside a:hover { background: #075d70; }
+        aside a, .download { display: inline-block; margin-top: 16px; padding: 12px 18px; border-radius: 6px; color: white; background: #0a2a43; font-weight: bold; text-decoration: none; }
+        aside a:hover, .download:hover, .download:focus-visible { background: #075d70; }
+        .download + p { margin-top: 8px; font-size: .92rem; }
         .artigo { margin-top: 14px; font-size: .95rem; }
         .artigo a { color: #075d70; overflow-wrap: anywhere; }
     </style>
@@ -131,6 +132,8 @@
             <h2>VertSEC</h2>
             <p>Simula a secagem de grãos em altas temperaturas e o consumo de energia durante a secagem do milho.</p>
             <p class="registro">Registro <strong>11537-5</strong> · 12/12/2010</p>
+            <a class="download" href="assets/downloads/VertSec.rar" download>Baixar VertSEC (RAR, 3,6 MB)</a>
+            <p>Extraia todos os arquivos para a mesma pasta e execute <code>setup.exe</code>.</p>
             <p class="artigo"><strong>Trabalho relacionado</strong> · CLIA e CONBEA 2010<br>
                 <a href="https://csouza-engineer.github.io/didatico/resumovertSEC.pdf">Programa computacional para simular a secagem de milho em secador com distribuição radial do ar (PDF)</a>
             </p>
